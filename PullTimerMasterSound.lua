@@ -32,7 +32,9 @@ local function playCountdown(remainingTime)
     end
 
     -- Play countdown sound
-    PlaySound(25477, "Master")
+    if remainingTime <= 10 then
+        PlaySound(25477, "Master")
+    end
 
     -- Schedule next countdown
     countdownTimer = C_Timer.After(1, function()
