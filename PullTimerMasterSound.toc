@@ -1,8 +1,7 @@
-## Interface: 110205, 110207, 120000, 120001, 120005
+## Interface: 120005, 120007, 120100
+## Version: v12.0.7
 ## Title: Pull Timer Master Sound
 ## Notes: Plays a sound on Pull Timer via Master channel
-## Author: SanTM
-## Version: v12.0.5
 
 ## Category: Combat
 ## Category-deDE: Kampf
